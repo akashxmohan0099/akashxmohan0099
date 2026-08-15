@@ -1,8 +1,10 @@
 # Akash Mohan
 
-### Product builder shipping useful software from idea to production.
+### Founder at MAGIC · Technical Director at Bridge To AI
 
-I build apps, AI-enabled platforms, and connected business systems at [Bridge To AI](https://bridgetoai.com.au). My work sits where product thinking, clean engineering, automation, and real operations meet.
+I build AI-native software for small-business operations. My work sits where product thinking, clean engineering, automation, and real operations meet—from finding the messy workflow to shipping the system people use every day.
+
+Based on the Gold Coast, Australia. Building [MAGIC](https://heymagic.co) and leading technical delivery at [Bridge To AI](https://bridgetoai.com.au).
 
 [![Bridge To AI](https://img.shields.io/badge/Bridge_To_AI-Visit_website-16352F?style=flat-square)](https://bridgetoai.com.au)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akashmohan0099/)
@@ -14,7 +16,13 @@ I build apps, AI-enabled platforms, and connected business systems at [Bridge To
 - **Web and mobile products** — polished customer experiences across browser, iOS, and macOS.
 - **Data-driven tools** — APIs, retrieval systems, forecasting, and practical automation around messy real-world data.
 
-Current product work includes **Cadre Hub**, **MAGIC**, **Muse**, **Wisp**, and the systems we deliver through **Bridge To AI**.
+## Selected work
+
+- **MAGIC** — AI-native business software for beauty and wellness professionals, covering inquiries, rebooking, follow-up, proposals, payments, and the admin between appointments.
+- **Cadre Hub** — a governed AI workspace for property development, connecting project delivery, company knowledge, meetings, documents, and day-to-day operations.
+- **Property operations platform** — bookings, operational dashboards, and automated guest flows for a short-term rentals business running 40+ properties.
+- **Muse** — a React Native wellness app with an integrated AI pipeline and Supabase-backed product experience.
+- **Wisp** — a native macOS speech utility built with Swift and local Whisper transcription.
 
 ## Stack
 
@@ -36,6 +44,7 @@ Current product work includes **Cadre Hub**, **MAGIC**, **Muse**, **Wisp**, and 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-181818?style=flat-square&logo=supabase&logoColor=3FCF8E)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white)
 ![Microsoft](https://img.shields.io/badge/Microsoft_Graph_%26_SharePoint-5E5E5E?style=flat-square&logo=microsoft&logoColor=white)
 
 **AI and quality**
@@ -50,5 +59,13 @@ Current product work includes **Cadre Hub**, **MAGIC**, **Muse**, **Wisp**, and 
 ## How I work
 
 I like lean products, short feedback loops, and engineering that holds up in production. I care about the whole path: understanding the real workflow, shaping the feature, building it cleanly, testing the risky boundaries, and verifying the live result.
+
+My route into software came through recruiting, growth, and people operations. I built websites, dashboards, automations, and operating systems inside those roles before moving into product and technical delivery full-time. That operator context helps me understand messy business workflows before they become software requirements.
+
+## Background
+
+- **Master of Business Administration**, Bond University — 2025–2027; ranked first in class for Economics.
+- **Bachelor of Business Administration**, Bangalore University — 2019–2022.
+- Earlier work across global people operations, growth, recruiting, web development, automation, and cross-functional team leadership.
 
 Most of my product and client source code is private by design. The work is active; the repositories simply protect the businesses and systems behind it.
